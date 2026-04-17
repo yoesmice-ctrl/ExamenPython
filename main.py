@@ -1,5 +1,5 @@
-from gestion_libros import registrar_libro, ver_inventario
-from buscar_libros import buscar_libro # type: ignore
+from data import registrar_libro, ver_inventario
+from gestion_libros import buscar_libro # type: ignore
 from prestamos import prestar_libro, devolver_libro # type: ignore
 from reportes import generar_reporte
 

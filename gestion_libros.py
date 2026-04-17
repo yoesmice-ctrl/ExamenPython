@@ -1,4 +1,4 @@
-from gestion_libros import cargar_libros
+from data import cargar_libros
 
 def buscar_libro():
     libros = cargar_libros()
@@ -10,7 +10,7 @@ def buscar_libro():
         if (criterio in l["titulo"].lower() or
             criterio in l["author"].lower() or
             criterio in l["genero"].lower()):
-            resultados.append(l)
+                resultados.append(l)
 
     if not resultados:
         print("No se encontraron resultados.")

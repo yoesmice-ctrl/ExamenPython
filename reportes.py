@@ -1,7 +1,8 @@
 import json
 import os
 from collections import defaultdict
-from gestion_libros import cargar_libros
+from gestion_libros import *
+import config
 
 def generar_reporte():
     libros = cargar_libros()
@@ -33,9 +34,9 @@ def generar_reporte():
             "libros": lista
         })
 
-    os.makedirs("data/reportes", exist_ok=True)
+    os.makedirs(config.ruta_absoluta/"data/reportes", exist_ok=True)
 
-    with open("data/reportes/reporte_libros.json", "w", encoding="utf-8") as f:
+    with open(config.ruta_absoluta/"data/reportes/reporte_libros.json", "w", encoding="utf-8") as f:
         json.dump(reporte, f, indent=4, ensure_ascii=False)
 
     input("\nPresione ENTER para continuar...")
